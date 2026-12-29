@@ -5,11 +5,11 @@ export default defineConfig({
   plugins: [
     cloudflareTest({
       wrangler: {
-        configPath: "./wrangler.jsonc"
-      }
-    })
+        configPath: "./wrangler.jsonc",
+      },
+    }),
   ],
   test: {
-    include: ["tests/**/*.test.ts"]
-  }
+    include: ["tests/**/*.test.ts"],
+  },
 });

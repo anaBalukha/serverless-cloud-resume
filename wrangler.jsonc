@@ -5,9 +5,18 @@
   "compatibility_date": "2026-12-25",
   "assets": {
     "directory": "./public",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
   },
   "observability": {
-    "enabled": true
-  }
+    "enabled": true,
+  },
+  "d1_databases": [
+    {
+      "binding": "resume_analytics",
+      "database_name": "resume-analytics",
+      "database_id": "86f40024-975e-41ab-a627-181f0677c65c",
+      "remote": true,
+      "migrations_dir": "database/migrations",
+    },
+  ],
 }
