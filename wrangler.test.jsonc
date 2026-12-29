@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "serverless-cloud-resume-test",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+  },
+  "observability": {
+    "enabled": false,
+  },
+  "d1_databases": [
+    {
+      "binding": "resume_analytics",
+      "database_name": "resume-analytics-test",
+      "database_id": "86f40024-975e-41ab-a627-181f0677c65c",
+      "remote": false,
+      "migrations_dir": "database/migrations",
+    },
+  ],
+}
